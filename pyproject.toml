@@ -1,0 +1,16 @@
+[project]
+name = "recall-voice-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.127.0",
+    "httpx>=0.28.1",
+    "noisereduce>=3.0.3",
+    "numpy>=2.4.0",
+    "python-dotenv>=1.2.1",
+    "samplerate>=0.2.3",
+    "uvicorn>=0.40.0",
+    "websockets>=15.0.1",
+]
